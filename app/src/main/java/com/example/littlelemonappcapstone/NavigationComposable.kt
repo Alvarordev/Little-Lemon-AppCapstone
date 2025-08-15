@@ -8,7 +8,7 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 
 @Composable
-fun Navigation(navController: NavHostController) {
+fun Navigation(navController: NavHostController, database: AppDatabase) {
     val context = LocalContext.current
     val sharedPreferences = context.getSharedPreferences("userData", Context.MODE_PRIVATE)
 
@@ -27,7 +27,8 @@ fun Navigation(navController: NavHostController) {
             Home(
                 onProfileClick = {
                     navController.navigate(Profile.route)
-                }
+                },
+                database = database
             )
         }
 

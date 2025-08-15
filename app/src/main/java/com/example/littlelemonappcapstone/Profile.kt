@@ -63,6 +63,7 @@ fun Profile(onLogout: () -> Unit) {
             OutlinedTextField(
                 value = firstName ?: "",
                 onValueChange = {},
+                readOnly = true,
                 label = { Text("First Name") },
                 modifier = Modifier
                     .fillMaxWidth()
@@ -73,6 +74,7 @@ fun Profile(onLogout: () -> Unit) {
                 value = lastName ?: "",
                 onValueChange = {
                 },
+                readOnly = true,
                 label = { Text("Last name") },
                 modifier = Modifier
                     .fillMaxWidth()
@@ -83,6 +85,7 @@ fun Profile(onLogout: () -> Unit) {
                 value = email ?: "",
                 onValueChange = {
                 },
+                readOnly = true,
                 label = { Text("Email") },
                 modifier = Modifier
                     .fillMaxWidth()
